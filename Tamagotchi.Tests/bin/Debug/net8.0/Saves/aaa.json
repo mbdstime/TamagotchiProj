@@ -1,0 +1,11 @@
+{
+  "Name": "aaa",
+  "Type": "Cat",
+  "IsDead": false,
+  "Fullness": 63,
+  "Happiness": 38,
+  "Health": 100,
+  "Energy": 73,
+  "LastRandomEvent": "aaa got offended (-20 happiness)",
+  "LastUpdated": "2025-12-03T13:56:29.96156+02:00"
+}

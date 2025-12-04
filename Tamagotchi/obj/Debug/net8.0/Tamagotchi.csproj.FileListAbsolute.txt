@@ -1,0 +1,28 @@
+C:\Users\ilyak\RiderProjects\Tamagotchi\Tamagotchi\bin\Debug\net8.0\Tamagotchi.exe
+C:\Users\ilyak\RiderProjects\Tamagotchi\Tamagotchi\bin\Debug\net8.0\Tamagotchi.deps.json
+C:\Users\ilyak\RiderProjects\Tamagotchi\Tamagotchi\bin\Debug\net8.0\Tamagotchi.runtimeconfig.json
+C:\Users\ilyak\RiderProjects\Tamagotchi\Tamagotchi\bin\Debug\net8.0\Tamagotchi.dll
+C:\Users\ilyak\RiderProjects\Tamagotchi\Tamagotchi\bin\Debug\net8.0\Tamagotchi.pdb
+C:\Users\ilyak\RiderProjects\Tamagotchi\Tamagotchi\obj\Debug\net8.0\Tamagotchi.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ilyak\RiderProjects\Tamagotchi\Tamagotchi\obj\Debug\net8.0\Tamagotchi.AssemblyInfoInputs.cache
+C:\Users\ilyak\RiderProjects\Tamagotchi\Tamagotchi\obj\Debug\net8.0\Tamagotchi.AssemblyInfo.cs
+C:\Users\ilyak\RiderProjects\Tamagotchi\Tamagotchi\obj\Debug\net8.0\Tamagotchi.csproj.CoreCompileInputs.cache
+C:\Users\ilyak\RiderProjects\Tamagotchi\Tamagotchi\obj\Debug\net8.0\Tamagotchi.dll
+C:\Users\ilyak\RiderProjects\Tamagotchi\Tamagotchi\obj\Debug\net8.0\refint\Tamagotchi.dll
+C:\Users\ilyak\RiderProjects\Tamagotchi\Tamagotchi\obj\Debug\net8.0\Tamagotchi.pdb
+C:\Users\ilyak\RiderProjects\Tamagotchi\Tamagotchi\obj\Debug\net8.0\Tamagotchi.genruntimeconfig.cache
+C:\Users\ilyak\RiderProjects\Tamagotchi\Tamagotchi\obj\Debug\net8.0\ref\Tamagotchi.dll
+C:\Users\ilyak\RiderProjects\Tamagotchi gpt\Tamagotchi\obj\Debug\net8.0\Tamagotchi.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ilyak\RiderProjects\Tamagotchi gpt\Tamagotchi\obj\Debug\net8.0\Tamagotchi.AssemblyInfoInputs.cache
+C:\Users\ilyak\RiderProjects\Tamagotchi gpt\Tamagotchi\obj\Debug\net8.0\Tamagotchi.AssemblyInfo.cs
+C:\Users\ilyak\RiderProjects\Tamagotchi gpt\Tamagotchi\obj\Debug\net8.0\Tamagotchi.csproj.CoreCompileInputs.cache
+C:\Users\ilyak\RiderProjects\Tamagotchi gpt\Tamagotchi\obj\Debug\net8.0\Tamagotchi.dll
+C:\Users\ilyak\RiderProjects\Tamagotchi gpt\Tamagotchi\obj\Debug\net8.0\refint\Tamagotchi.dll
+C:\Users\ilyak\RiderProjects\Tamagotchi gpt\Tamagotchi\obj\Debug\net8.0\Tamagotchi.pdb
+C:\Users\ilyak\RiderProjects\Tamagotchi gpt\Tamagotchi\bin\Debug\net8.0\Tamagotchi.exe
+C:\Users\ilyak\RiderProjects\Tamagotchi gpt\Tamagotchi\bin\Debug\net8.0\Tamagotchi.deps.json
+C:\Users\ilyak\RiderProjects\Tamagotchi gpt\Tamagotchi\bin\Debug\net8.0\Tamagotchi.runtimeconfig.json
+C:\Users\ilyak\RiderProjects\Tamagotchi gpt\Tamagotchi\bin\Debug\net8.0\Tamagotchi.dll
+C:\Users\ilyak\RiderProjects\Tamagotchi gpt\Tamagotchi\bin\Debug\net8.0\Tamagotchi.pdb
+C:\Users\ilyak\RiderProjects\Tamagotchi gpt\Tamagotchi\obj\Debug\net8.0\Tamagotchi.genruntimeconfig.cache
+C:\Users\ilyak\RiderProjects\Tamagotchi gpt\Tamagotchi\obj\Debug\net8.0\ref\Tamagotchi.dll

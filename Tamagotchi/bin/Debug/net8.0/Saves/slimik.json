@@ -1,0 +1,14 @@
+{
+  "Name": "slimik",
+  "Type": "Slime",
+  "IsDead": false,
+  "Fullness": 41,
+  "Happiness": 36,
+  "Health": 82,
+  "Energy": 42,
+  "LastRandomEvent": "slimik split briefly (-10 happiness)",
+  "ActionsCount": 0,
+  "BornTime": "2025-12-02T14:57:22.2995093+02:00",
+  "LifeSeconds": 32,
+  "LastUpdated": "2025-12-02T14:57:54.8488506+02:00"
+}

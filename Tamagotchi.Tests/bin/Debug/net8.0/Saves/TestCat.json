@@ -1,0 +1,11 @@
+{
+  "Name": "TestCat",
+  "Type": "Cat",
+  "IsDead": false,
+  "Fullness": 77,
+  "Happiness": 66,
+  "Health": 100,
+  "Energy": 60,
+  "LastRandomEvent": "No events yet.",
+  "LastUpdated": "2025-12-04T17:41:34.5914247+02:00"
+}

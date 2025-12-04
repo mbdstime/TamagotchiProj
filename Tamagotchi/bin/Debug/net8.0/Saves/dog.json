@@ -1,0 +1,14 @@
+{
+  "Name": "dog",
+  "Type": "Dog",
+  "IsDead": false,
+  "Fullness": 42,
+  "Happiness": 50,
+  "Health": 45,
+  "Energy": 58,
+  "LastRandomEvent": "dog ran in circles (-20 energy)",
+  "ActionsCount": 0,
+  "BornTime": "2025-12-02T14:53:52.4818288+02:00",
+  "LifeSeconds": 34,
+  "LastUpdated": "2025-12-02T14:47:02.260547+02:00"
+}

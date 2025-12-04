@@ -1,0 +1,11 @@
+{
+  "Name": "bodun",
+  "Type": "Dog",
+  "IsDead": true,
+  "Fullness": 0,
+  "Happiness": 0,
+  "Health": 0,
+  "Energy": 0,
+  "LastRandomEvent": "bodun has died...",
+  "LastUpdated": "2025-12-04T13:45:29.1360136+02:00"
+}

@@ -1,0 +1,14 @@
+{
+  "Name": "catt",
+  "Type": "Cat",
+  "IsDead": true,
+  "Fullness": 0,
+  "Happiness": 0,
+  "Health": 0,
+  "Energy": 0,
+  "LastRandomEvent": "catt got offended (-20 happiness)",
+  "ActionsCount": 0,
+  "BornTime": "2025-12-02T14:53:52.4815432+02:00",
+  "LifeSeconds": 34,
+  "LastUpdated": "2025-12-02T14:32:13.7012569+02:00"
+}

@@ -1,0 +1,14 @@
+{
+  "Name": "aaaa",
+  "Type": "Slime",
+  "IsDead": false,
+  "Fullness": 8,
+  "Happiness": 24,
+  "Health": 4,
+  "Energy": 8,
+  "LastRandomEvent": "aaaa evaporated (-5 fullness)",
+  "ActionsCount": 0,
+  "BornTime": "2025-12-02T14:55:39.4678214+02:00",
+  "LifeSeconds": 95,
+  "LastUpdated": "2025-12-02T14:57:14.4014703+02:00"
+}

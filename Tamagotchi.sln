@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36109.1 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Tamagotchi", "Tamagotchi\Tamagotchi.csproj", "{D52C4D35-2896-4D12-A8A6-D342C7827C65}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Tamagotchi.Tests", "Tamagotchi.Tests\Tamagotchi.Tests.csproj", "{F3FF5CEF-BAE6-4F12-A278-A6874CE92A53}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D52C4D35-2896-4D12-A8A6-D342C7827C65}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D52C4D35-2896-4D12-A8A6-D342C7827C65}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D52C4D35-2896-4D12-A8A6-D342C7827C65}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D52C4D35-2896-4D12-A8A6-D342C7827C65}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F3FF5CEF-BAE6-4F12-A278-A6874CE92A53}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F3FF5CEF-BAE6-4F12-A278-A6874CE92A53}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F3FF5CEF-BAE6-4F12-A278-A6874CE92A53}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F3FF5CEF-BAE6-4F12-A278-A6874CE92A53}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {50600A8C-3E07-464A-AD40-5D279D0820BF}
+	EndGlobalSection
+EndGlobal

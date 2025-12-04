@@ -1,0 +1,14 @@
+{
+  "Name": "pig",
+  "Type": "Pig",
+  "IsDead": false,
+  "Fullness": 5,
+  "Happiness": 15,
+  "Health": 13,
+  "Energy": -5,
+  "LastRandomEvent": "pig raided the food storage (-25 fullness)",
+  "ActionsCount": 0,
+  "BornTime": "2025-12-02T14:55:39.4815699+02:00",
+  "LifeSeconds": 147,
+  "LastUpdated": "2025-12-02T14:58:07.2155259+02:00"
+}

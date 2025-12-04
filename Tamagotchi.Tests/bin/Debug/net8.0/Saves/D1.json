@@ -1,0 +1,11 @@
+{
+  "Name": "D1",
+  "Type": "Dog",
+  "IsDead": false,
+  "Fullness": 40,
+  "Happiness": 90,
+  "Health": 95,
+  "Energy": 70,
+  "LastRandomEvent": "No events yet.",
+  "LastUpdated": "2025-12-04T17:41:34.6200031+02:00"
+}

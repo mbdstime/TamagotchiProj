@@ -1,0 +1,14 @@
+{
+  "Name": "piggggg",
+  "Type": "Pig",
+  "IsDead": false,
+  "Fullness": 59,
+  "Happiness": 62,
+  "Health": 60,
+  "Energy": 98,
+  "LastRandomEvent": "piggggg overplayed (-10 energy)",
+  "ActionsCount": 0,
+  "BornTime": "2025-12-02T14:55:50.2271975+02:00",
+  "LifeSeconds": 50,
+  "LastUpdated": "2025-12-02T14:56:40.6271749+02:00"
+}

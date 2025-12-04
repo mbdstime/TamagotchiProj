@@ -1,0 +1,11 @@
+{
+  "Name": "P1",
+  "Type": "Pig",
+  "IsDead": false,
+  "Fullness": 30,
+  "Happiness": 60,
+  "Health": 90,
+  "Energy": 50,
+  "LastRandomEvent": "No events yet.",
+  "LastUpdated": "2025-12-04T17:41:34.6200097+02:00"
+}

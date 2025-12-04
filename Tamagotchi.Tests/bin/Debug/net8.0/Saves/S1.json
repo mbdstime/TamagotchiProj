@@ -1,0 +1,11 @@
+{
+  "Name": "S1",
+  "Type": "Slime",
+  "IsDead": false,
+  "Fullness": 10,
+  "Happiness": 40,
+  "Health": 80,
+  "Energy": 100,
+  "LastRandomEvent": "No events yet.",
+  "LastUpdated": "2025-12-04T17:41:34.6200109+02:00"
+}
